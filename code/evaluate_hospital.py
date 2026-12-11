@@ -73,6 +73,8 @@ def infer(frames_root, checkpoint, reference, labels, *, verify_predictions=True
     for item in reference["ids"]:
         frames = sorted(groups[item], key=lambda frame: int(frame["frame_index"]))
         paths = [frame["image_relative_path"] for frame in frames]
+        if not (Path(frames_root) / "frames").is_dir():
+            paths = [path.removeprefix("frames/") for path in paths]
         annotations = [
             [
                 int(frame[f"{attribute}_score_0_4"]) if frame[f"{attribute}_mask"] == "1" else -1
@@ -95,7 +97,7 @@ def infer(frames_root, checkpoint, reference, labels, *, verify_predictions=True
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checkpoints", type=Path, help="Directory containing the original SEED.pt files.")
-    parser.add_argument("--frames-root", type=Path, help="Directory containing the extracted frames directory.")
+    parser.add_argument("--frames-root", type=Path, help="Dataset root containing video directories or the legacy frames directory.")
     args = parser.parse_args()
     if (args.checkpoints is None) != (args.frames_root is None):
         parser.error("--checkpoints and --frames-root must be supplied together.")
