@@ -1,0 +1,9 @@
+Apple ML-MobileOne, mobileone.py
+Copyright (C) 2022 Apple Inc. All Rights Reserved.
+Packaged as code/mobileone_official.py.
+Official source: https://github.com/apple-aiml-research/ml-mobileone/blob/main/mobileone.py
+Git blob: 8a0497978067a3574983bcb9319e7ba4612049b0 (identical to the original package member).
+LICENSE blob: dce26f1359d9746fbc4b0469d5376d8c9b9e9e97
+ACKNOWLEDGEMENTS blob: 7e4647018c844306c046db59bded10c8729ee3df
+Source of notices: the LICENSE and ACKNOWLEDGEMENTS files in the official repository above.
+The supplied copies retain the original text. This notice concerns the bundled MobileOne source.
