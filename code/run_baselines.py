@@ -29,7 +29,7 @@ MODELS = ("lcnetv2_base", "mobileone_s0", "fasternet_t0", "repvit_m0_9",
           "fastvit_t8", "mobilenetv4_conv_small")
 TRIALS = (
     (3e-4, 0.01, False, 224, 14),
-    (8e-4, 0.01, True, 224, 20),
+    (8e-4, 0.01, True, 224, 100),
     (1e-4, 0.001, False, 256, 22),
     (5e-4, 0.003, True, 288, 26),
     (2e-3, 0.02, False, 224, 26),
