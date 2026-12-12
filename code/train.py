@@ -215,7 +215,7 @@ if __name__=="__main__":
     p.add_argument("--mask",choices=FIVE_MASKS,required=True)
     p.add_argument("--workers",type=int,default=2)
     p.add_argument("--test",action="store_true")
-    p.add_argument("--epochs", type=int, default=100, help="Training budget; use 10 for the archived hospital protocol.")
+    p.add_argument("--epochs", type=int, default=100)
     a=p.parse_args()
     if a.epochs <= 0:
         p.error("--epochs must be positive")

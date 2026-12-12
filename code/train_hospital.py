@@ -218,7 +218,7 @@ if __name__=="__main__":
     p.add_argument("--test",action="store_true")
     p.add_argument("--test-frames", type=int, default=0, help="Maximum number of uniformly sampled frames. Zero uses all frames.")
     p.add_argument("--lr", type=float, default=0.00025)
-    p.add_argument("--epochs", type=int, default=100, help="Training budget; use 10 for the archived hospital protocol.")
+    p.add_argument("--epochs", type=int, default=100)
     a=p.parse_args()
     if a.epochs <= 0:
         p.error("--epochs must be positive")
